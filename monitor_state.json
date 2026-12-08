@@ -312,10 +312,10 @@
   },
   "https://dragonfirecollectibles.com/product/pokemon-tcg-terapagos-ex-ultra-premium-collection": {
     "available": true,
-    "title": "Pokemon TCG – Terapagos ex Ultra-Premium Collection",
+    "title": "Pokemon TCG - Terapagos ex Ultra-Premium Collection",
     "store": "Dragonfire",
     "price": "199.99 EUR",
-    "since": "2026-07-04T09:12:11"
+    "since": "2026-12-08T15:18:58"
   },
   "https://dragonfirecollectibles.com/product/ultra-prism-single-pack-blister-alolan-sandshrew": {
     "available": false,
@@ -1117,10 +1117,10 @@
   },
   "https://dragonfirecollectibles.com/product/pokemon-tcg-30th-celebration-ultra-premium-collection-day": {
     "available": false,
-    "title": "Pokemon TCG – 30th Celebration: Ultra Premium Collection – Day",
+    "title": "Pokemon TCG - 30th Celebration: Ultra Premium Collection - Day",
     "store": "Dragonfire",
     "price": "399.99 EUR",
-    "since": "2026-11-27T13:48:41"
+    "since": "2026-12-08T15:18:58"
   },
   "https://kofuku.de/products/black-weeks-pokemon-mega-entwicklung-me06-delta-herrschaft-booster-display-deutsch-nur-online": {
     "available": true,
@@ -1142,5 +1142,12 @@
     "store": "Kofuku",
     "price": "650,00 EUR",
     "since": "2026-12-04T21:07:13"
+  },
+  "https://dragonfirecollectibles.com/product/pokemon-tcg-ionos-bellibolt-ex-premium-collection": {
+    "available": true,
+    "title": "Pokemon TCG: Iono’s Bellibolt EX Premium Collection",
+    "store": "Dragonfire",
+    "price": "64.99 EUR",
+    "since": "2026-12-08T15:18:58"
   }
 }
