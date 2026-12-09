@@ -395,11 +395,11 @@
     "since": "2026-10-20T06:21:28"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Ultra-Premium-Collection": {
-    "available": true,
+    "available": false,
     "title": "Pokemon 30th Celebration UPC (Ultra Premium Collection)",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-09T08:36:04"
+    "since": "2026-12-09T11:06:54"
   },
   "https://www.card-corner.de/Pokemon-Celebration-Ultra-Premium-Kollektion-Deutsch": {
     "available": false,
