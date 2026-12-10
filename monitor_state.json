@@ -214,10 +214,10 @@
   },
   "https://www.efantasy.gr/el/προϊόντα/pokemon-tcg/414108-pokemon-tcg-30th-celebration-ultra-premium-collection": {
     "available": false,
-    "title": "eFantasy.gr - Games 'n' Comics - Εδώ θα βρείτε τεράστια ποικιλία από παιχνίδια, επιτραπέζια, Funko Pop! φιγούρες, comics, puzzles, δώρα",
+    "title": "efantasy.gr",
     "store": "eFantasy",
     "price": "",
-    "since": "2026-12-10T07:32:05"
+    "since": "2026-12-10T08:47:05"
   },
   "https://gamescape.gr/shop/tcg-accessories/sleeves/standard-art-sleeves/dragon-ball-super-card-game-fusion-world-card-goku-ultra-instinct-sleeves-vol-4": {
     "available": true,
@@ -381,11 +381,11 @@
     "since": "2026-12-08T15:36:28"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Booster-Bundle": {
-    "available": true,
+    "available": false,
     "title": "Pokemon 30th Celebration Booster Bundle (30th Anniversary)",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-10T06:20:16"
+    "since": "2026-12-10T08:51:16"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Elite-Trainer-Box": {
     "available": true,
