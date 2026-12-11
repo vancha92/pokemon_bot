@@ -1149,5 +1149,12 @@
     "store": "Dragonfire",
     "price": "64.99 EUR",
     "since": "2026-12-08T15:18:58"
+  },
+  "https://dragonfirecollectibles.com/product/pokemon-tcg-shining-fates-premium-collection-shiny-dragapult-vmax": {
+    "available": true,
+    "title": "Pokémon TCG: Shining Fates Premium Collection (Shiny Dragapult VMAX)",
+    "store": "Dragonfire",
+    "price": "139.99 EUR",
+    "since": "2026-12-11T18:03:43"
   }
 }
