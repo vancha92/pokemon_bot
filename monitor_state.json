@@ -214,10 +214,10 @@
   },
   "https://www.efantasy.gr/el/προϊόντα/pokemon-tcg/414108-pokemon-tcg-30th-celebration-ultra-premium-collection": {
     "available": false,
-    "title": "eFantasy.gr - Games 'n' Comics - Εδώ θα βρείτε τεράστια ποικιλία από παιχνίδια, επιτραπέζια, Funko Pop! φιγούρες, comics, puzzles, δώρα",
+    "title": "efantasy.gr",
     "store": "eFantasy",
     "price": "",
-    "since": "2026-12-15T13:32:15"
+    "since": "2026-12-15T15:03:31"
   },
   "https://gamescape.gr/shop/tcg-accessories/sleeves/standard-art-sleeves/dragon-ball-super-card-game-fusion-world-card-goku-ultra-instinct-sleeves-vol-4": {
     "available": true,
@@ -1156,5 +1156,12 @@
     "store": "Dragonfire",
     "price": "139.99 EUR",
     "since": "2026-12-11T19:03:31"
+  },
+  "https://www.efantasy.gr/el/προϊόντα/δώρα/392824-sailor-moon-luna-premium-μαγνητάκι-ψυγείου": {
+    "available": true,
+    "title": "Sailor Moon - Luna Premium Μαγνητάκι Ψυγείου",
+    "store": "eFantasy",
+    "price": "7 EUR",
+    "since": "2026-12-15T15:03:31"
   }
 }
