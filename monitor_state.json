@@ -1163,5 +1163,12 @@
     "store": "eFantasy",
     "price": "7 EUR",
     "since": "2026-12-15T15:03:31"
+  },
+  "https://www.fantasy-shop.gr/en/30th-celebration-ditto-premium-collection.html": {
+    "available": false,
+    "title": "30th Celebration Ditto Premium Collection",
+    "store": "Fantasy Shop",
+    "price": "65 EUR",
+    "since": "2026-12-16T00:49:12"
   }
 }
