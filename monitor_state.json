@@ -189,7 +189,7 @@
     "since": "2026-07-24T09:46:44"
   },
   "_meta": {
-    "last_heartbeat": "2026-12-15T19:36:15"
+    "last_heartbeat": "2026-12-16T19:50:53"
   },
   "https://www.efantasy.gr/el/προϊόντα/game-accessories/361789-evoretro-pet-protector-for-151-ultra-premium-collection-pokemon-2-pack": {
     "available": false,
@@ -374,11 +374,11 @@
     "since": "2026-11-25T08:35:50"
   },
   "https://www.card-corner.de/Pokemon-30-Jahre-Ultra-Premium-Kollektion": {
-    "available": true,
+    "available": false,
     "title": "Pokemon 30 Jahre Ultra Premium Kollektion",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-08T15:36:28"
+    "since": "2026-12-16T19:50:29"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Booster-Bundle": {
     "available": true,
