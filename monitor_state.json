@@ -1170,5 +1170,12 @@
     "store": "Fantasy Shop",
     "price": "65 EUR",
     "since": "2026-12-16T00:49:12"
+  },
+  "https://www.efantasy.gr/el/προϊόντα/pokemon-tcg/343958-pokemon-tcg-scarlet-violet-destined-rivals-booster-box-36-boosters": {
+    "available": true,
+    "title": "Pokemon TCG Scarlet & Violet Destined Rivals - Booster Box (36 Boosters)",
+    "store": "eFantasy",
+    "price": "319 EUR",
+    "since": "2026-12-18T15:47:14"
   }
 }
