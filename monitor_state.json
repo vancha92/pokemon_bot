@@ -1184,5 +1184,12 @@
     "store": "eFantasy",
     "price": "29 EUR",
     "since": "2026-12-19T11:47:31"
+  },
+  "https://dabas.hr/product/slg-pokemon-oricorio-mcxex-upc-24-pristine-10": {
+    "available": true,
+    "title": "SLG Pokémon Oricorio MCXEX UPC #24 Pristine 10",
+    "store": "Dabas",
+    "price": "",
+    "since": "2026-12-20T16:32:34"
   }
 }
