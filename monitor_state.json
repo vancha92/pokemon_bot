@@ -703,11 +703,11 @@
     "since": "2026-09-05T19:35:23"
   },
   "https://www.card-corner.de/Pokemon-Delta-Herrschaft-Display": {
-    "available": true,
+    "available": false,
     "title": "Pokemon Delta Herrschaft Display (36 Booster, Deutsch)",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-29T07:35:51"
+    "since": "2026-12-29T12:36:08"
   },
   "https://www.card-corner.de/Pokemon-Delta-Herrschaft-Top-Trainer-Box": {
     "available": true,
@@ -717,11 +717,11 @@
     "since": "2026-08-02T07:35:35"
   },
   "https://www.card-corner.de/Pokemon-Delta-Reign-Display": {
-    "available": false,
+    "available": true,
     "title": "Pokemon Delta Reign Display kaufen (36 Booster, Englisch)",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-27T14:50:08"
+    "since": "2026-12-29T12:36:09"
   },
   "https://www.card-corner.de/Pokemon-Delta-Reign-Elite-Trainer-Box": {
     "available": true,
