@@ -183,10 +183,10 @@
   },
   "https://poke-power.eu/products/pokemon-tcg-pokemon-go-premium-collection-radiant-eevee": {
     "available": false,
-    "title": "Pokémon – Pokémon Go Premium Collection Radiant Eevee",
+    "title": "Pokémon – Pokémon GO Premium Collection Radiant Eevee",
     "store": "PokePower",
     "price": "49.90 EUR",
-    "since": "2026-12-31T13:32:36"
+    "since": "2026-12-31T19:17:26"
   },
   "_meta": {
     "last_heartbeat": "2026-12-30T21:25:33"
@@ -388,11 +388,11 @@
     "since": "2026-12-10T14:22:12"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Elite-Trainer-Box": {
-    "available": false,
+    "available": true,
     "title": "Pokemon 30th Celebration ETB (30th Anniversary) Englisch",
     "store": "Card Corner",
     "price": "",
-    "since": "2026-12-30T18:36:47"
+    "since": "2026-12-31T19:20:27"
   },
   "https://www.card-corner.de/Pokemon-30th-Celebration-Ultra-Premium-Collection": {
     "available": true,
@@ -1205,5 +1205,12 @@
     "store": "Card Corner",
     "price": "",
     "since": "2026-12-31T00:35:26"
+  },
+  "https://poke-power.eu/products/pokemon-vstar-premium-pin-collection-kleavor": {
+    "available": false,
+    "title": "Pokémon – Kleavor VSTAR Premium Collection",
+    "store": "PokePower",
+    "price": "44.90 EUR",
+    "since": "2026-12-31T19:17:26"
   }
 }
