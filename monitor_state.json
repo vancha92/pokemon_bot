@@ -1198,5 +1198,12 @@
     "store": "eFantasy",
     "price": "24 EUR",
     "since": "2026-12-29T14:49:22"
+  },
+  "https://www.card-corner.de/Pokemon-Unova-Heavy-Hitters-Premium-Collection-EN": {
+    "available": true,
+    "title": "Pokemon Unova Heavy Hitters Premium Collection (EN)",
+    "store": "Card Corner",
+    "price": "",
+    "since": "2026-12-31T00:35:26"
   }
 }
